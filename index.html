@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impact — Privacy Policy</title>
+<style>
+  :root{
+    --bg-base:#ECEEF2; --bg-surface:#F5F6FA; --bg-raised:#FDFDFE;
+    --accent:#1D4ED8; --text:#1A1D24; --text-2:#4A4E58; --text-3:#676B78;
+    --border:#E2E4E9; --radius:12px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg-base);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 24px 96px}
+  header{margin-bottom:40px}
+  .brand{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px}
+  .brand .mark{width:36px;height:36px;border-radius:10px;background:var(--accent);
+    display:flex;align-items:center;justify-content:center;color:#F8F9FB;font-weight:700;font-size:18px}
+  .brand .name{font-weight:600;font-size:18px;letter-spacing:-0.01em}
+  h1{font-size:30px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px}
+  .effective{color:var(--text-3);font-size:14px}
+  section{background:var(--bg-raised);border:1px solid var(--border);border-radius:var(--radius);
+    padding:24px 28px;margin-bottom:16px}
+  h2{font-size:17px;font-weight:600;margin-bottom:10px;letter-spacing:-0.01em}
+  p{color:var(--text-2);font-size:15px;margin-bottom:10px}
+  p:last-child{margin-bottom:0}
+  ul{color:var(--text-2);font-size:15px;padding-left:20px;margin-bottom:10px}
+  li{margin-bottom:6px}
+  .callout{background:var(--bg-surface);border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;padding:12px 16px;margin:12px 0;font-size:14px;color:var(--text-2)}
+  .placeholder{background:#FFF7E6;border:1px dashed #D9A514;border-radius:6px;
+    padding:1px 6px;font-size:13px;color:#8F6B00;font-weight:600}
+  footer{color:var(--text-3);font-size:13px;text-align:center;margin-top:40px}
+  a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="mark">I</div><div class="name">Impact</div></div>
+    <h1>Privacy Policy</h1>
+    <div class="effective">Effective date: December 25, 2026</div>
+  </header>
+
+  <section>
+    <h2>The short version</h2>
+    <p>Impact is a private fitness tracker built for a small group of friends. <strong>We do not collect,
+    sell, or share your personal data.</strong> Your workouts and food logs live on your device. The only
+    data that ever leaves your phone is the food searches and barcode lookups you explicitly make,
+    which go directly to the open food databases that power those features.</p>
+  </section>
+
+  <section>
+    <h2>Data stored on your device</h2>
+    <p>Impact stores the following entirely on your device, in the app's local database:</p>
+    <ul>
+      <li><strong>Workout logs</strong> — exercises, sets, reps, and weights you record.</li>
+      <li><strong>Food and nutrition logs</strong> — meals, foods, quantities, and macro amounts you log.</li>
+      <li><strong>Daily targets</strong> — the calorie and macro targets you set.</li>
+    </ul>
+    <p>This data is never uploaded to us or to anyone else. Deleting the app deletes this data.</p>
+  </section>
+
+  <section>
+    <h2>Data that leaves your device</h2>
+    <p>When you use food search or barcode scanning, Impact sends your query directly to the service
+    providing that feature:</p>
+    <ul>
+      <li><strong>Food search</strong> — your search terms are sent to the USDA FoodData Central
+      API (fdc.nal.usda.gov), operated by the U.S. Department of Agriculture.</li>
+      <li><strong>Barcode lookup</strong> — the barcode number you scan is sent to the Open Food Facts
+      database (world.openfoodfacts.org), an open, community-run product database.</li>
+    </ul>
+    <p>These requests contain only the text you searched for or the barcode you scanned. They are not
+    linked to your identity, and Impact does not add any identifying information to them.</p>
+  </section>
+
+  <section>
+    <h2>What Impact does NOT do</h2>
+    <ul>
+      <li>No accounts or sign-in — there is no Impact account system.</li>
+      <li>No analytics, tracking, or advertising of any kind.</li>
+      <li>No HealthKit integration — Impact never reads or writes your health data.</li>
+      <li>No location collection. This build does not collect or transmit location data.
+      A future version with run tracking will keep GPS data on your device only.</li>
+      <li>We never sell or share your data — because we don't have it.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Children's privacy</h2>
+    <p>Impact is not directed to children under 13 and does not knowingly collect data from them.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes (for example, when new features ship), we will update the effective date
+    above and publish the new version at this same address.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy? Contact
+    arif.hassaan@icloud.com.</p>
+  </section>
+
+  <footer>Impact — built by Hassan Minhas</footer>
+</div>
+<!--
+  Published 2026-12-25 via GitHub Pages (public repo: impact-privacy-policy).
+  TODO: when run tracking (on-device GPS) ships, confirm the location wording
+  still matches the shipped behavior before release.
+-->
+</body>
+</html>
